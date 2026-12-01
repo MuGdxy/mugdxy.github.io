@@ -8,9 +8,9 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Xinyu LU's Profile"
+title                    : "Xinyu Lu"
 title_separator          : "-"
-name                     : &name "Xinyu LU"
+name                     : &name "Xinyu Lu"
 description              : &description "Xinyu Lu: research scientist in physics-based simulation, Incremental Potential Contact (IPC) and GPU computing."
 url                      : https://mugdxy.github.io/ # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -22,7 +22,7 @@ repository               : "MuGdxy/mugdxy.github.io"
 author:
   # Biographic information
   avatar           : # no photo; put an image in /images/ and set its file name here to show one
-  name             : "Xinyu LU"
+  name             : "Xinyu Lu"
   pronouns         : "he/his" # example: "she/her"  
   bio              : "Physics-based simulation, IPC and GPU computing for graphics and robotics."
   location         : "Paris, France"
@@ -76,12 +76,12 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
+  preprints:
+    title: 'Preprints'
   journals:
     title: 'Journal Articles'
   conferences:
     title: 'Conference Papers'
-  preprints:
-    title: 'Preprints'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
